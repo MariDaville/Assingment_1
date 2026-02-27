@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+ 
+
+  .card {
+
+    background: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 12px 12px;
+    box-shadow: 3px 3px 10px rgba(26, 2, 243, 0.966);
+  }
+
+
+  button {
+    font-family: monospace;
+    margin: 10px 6px 0 0;
+    padding: 10px;
+    background: rgb(49, 46, 238);
+    box-shadow: 10px 5px 10px rgba(2, 68, 250, 0.658);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  p {
+    color: darkblue;
+    font-size: 18px;
+  }
+
+  h2, #demo {
+    font-family: monospace;
+  }
